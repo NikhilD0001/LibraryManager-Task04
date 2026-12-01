@@ -1,0 +1,23 @@
+LIBRARY MANAGER - AUTOMATED TEST RESULTS
+
+Test program: tests/tests.cpp
+Language: C++17
+
+[PASS] Linear Search - Existing ID
+[PASS] Linear Search - Missing ID
+[PASS] Linear Search - First record
+[PASS] Linear Search - Negative ID
+[PASS] Title Search - Existing title
+[PASS] Title Search - Missing title
+[PASS] Bubble Sort - Ascending IDs
+[PASS] Binary Search - Existing ID
+[PASS] Binary Search - Missing ID
+[PASS] Binary Search - Negative ID
+[PASS] Selection Sort - Alphabetical titles
+[PASS] Empty collection boundary case
+[PASS] Single-book boundary case
+
+RESULT: All tests passed successfully!
+
+Actual compiler run:
+All tests passed successfully!\n
